@@ -1,0 +1,107 @@
+{
+  "app/build.gradle": {
+    "mtime": 1798334270.3021057,
+    "ast_hash": "f4f5b5ffe9525fd1118cba2619a6ff28",
+    "semantic_hash": ""
+  },
+  "app/src/androidTest/java/br/com/tradutor/OfflineModelsTest.java": {
+    "mtime": 1798333786.52364,
+    "ast_hash": "b6400f8aa80607bf731fb85ff749eca7",
+    "semantic_hash": ""
+  },
+  "app/src/main/java/br/com/tradutor/LocalTranslator.java": {
+    "mtime": 1798334270.2998035,
+    "ast_hash": "ad703da5361fabb2048a70f6f660f9e5",
+    "semantic_hash": ""
+  },
+  "app/src/main/java/br/com/tradutor/MainActivity.java": {
+    "mtime": 1798333717.395964,
+    "ast_hash": "fb24125a9651528416cabcac7602a52c",
+    "semantic_hash": ""
+  },
+  "app/src/main/java/br/com/tradutor/Microphone.java": {
+    "mtime": 1798331940.9707367,
+    "ast_hash": "b985a5bd18f31212336cc59842fa1efc",
+    "semantic_hash": ""
+  },
+  "app/src/main/java/br/com/tradutor/OfflineModels.java": {
+    "mtime": 1798334270.3008144,
+    "ast_hash": "c17a90fa9410e489c9c72421545116bc",
+    "semantic_hash": ""
+  },
+  "app/src/main/java/br/com/tradutor/TranslationTokenizer.java": {
+    "mtime": 1798329472.3586073,
+    "ast_hash": "1db6e84aeb4fabf078f6c7662bdeb3ad",
+    "semantic_hash": ""
+  },
+  "app/src/main/java/br/com/tradutor/TravelView.java": {
+    "mtime": 1798334310.8979087,
+    "ast_hash": "6d1d083354f4c8ddeabcde197d4af7a0",
+    "semantic_hash": ""
+  },
+  "app/src/test/java/br/com/tradutor/TranslationTest.java": {
+    "mtime": 1798334280.5571835,
+    "ast_hash": "c59125f7bdbecd3d8b6f7d638f566543",
+    "semantic_hash": ""
+  },
+  "prepare_models.py": {
+    "mtime": 1798334270.298339,
+    "ast_hash": "3045d498c827413c92bc1e4186a9ac82",
+    "semantic_hash": ""
+  },
+  "settings.gradle": {
+    "mtime": 1798324007.648993,
+    "ast_hash": "41d9fe474f4a7dc1ad55730a150c324f",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1798334270.3021057,
+    "ast_hash": "621a3aeb09088141ecefbfce2acb6284",
+    "semantic_hash": ""
+  },
+  "app/src/main/java/br/com/tradutor/AudioPlayer.java": {
+    "mtime": 1798328903.4511826,
+    "ast_hash": "3e1dba93fad87461dc58dffb9814c7f3",
+    "semantic_hash": ""
+  },
+  "app/src/main/java/br/com/tradutor/ImageEnhancer.java": {
+    "mtime": 1798328779.7468152,
+    "ast_hash": "0a807781c424a662b1f99e1d30f08b10",
+    "semantic_hash": ""
+  },
+  "app/src/main/java/br/com/tradutor/InlineCamera.java": {
+    "mtime": 1798333627.4517603,
+    "ast_hash": "eb5f32ffd6b8bf4d25010259279c28f4",
+    "semantic_hash": ""
+  },
+  "app/src/main/java/br/com/tradutor/PhotoSelectionView.java": {
+    "mtime": 1798333872.1220236,
+    "ast_hash": "4963339d93a2244700d76e58397b97eb",
+    "semantic_hash": ""
+  },
+  "app/src/main/java/br/com/tradutor/UiIcons.java": {
+    "mtime": 1798328808.6360505,
+    "ast_hash": "20b84be380064950cd397c2091ddcf1b",
+    "semantic_hash": ""
+  },
+  "app/src/main/java/br/com/tradutor/AudioChunks.java": {
+    "mtime": 1798331704.9059353,
+    "ast_hash": "61baec90108ce481ab4a9dd0af179127",
+    "semantic_hash": ""
+  },
+  "app/src/main/java/br/com/tradutor/AudioFiles.java": {
+    "mtime": 1798331704.9073946,
+    "ast_hash": "c6d9767d44ae2e1e0889866e0a5c7554",
+    "semantic_hash": ""
+  },
+  "app/src/main/java/br/com/tradutor/LiveCameraTranslation.java": {
+    "mtime": 1798334091.2267697,
+    "ast_hash": "f5c12eedc7c874a98062202e76535fe0",
+    "semantic_hash": ""
+  },
+  "app/src/test/java/br/com/tradutor/AudioChunksTest.java": {
+    "mtime": 1798332086.4622452,
+    "ast_hash": "4e604427317151e0d7025e0fa8eb308c",
+    "semantic_hash": ""
+  }
+}

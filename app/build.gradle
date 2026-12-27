@@ -1,0 +1,50 @@
+plugins {
+    id 'com.android.application' version '8.7.3'
+}
+
+def modelDir = providers.gradleProperty('modelDir').orElse("${System.getenv('LOCALAPPDATA')}/TradutorBuild")
+def modelRoot = file(modelDir.get())
+def androidAbi = providers.gradleProperty('androidAbi').orElse('arm64-v8a')
+
+android {
+    namespace 'br.com.tradutor'
+    compileSdk 35
+    buildToolsVersion '35.0.0'
+
+    defaultConfig {
+        applicationId 'br.com.tradutor'
+        minSdk 34
+        targetSdk 34
+        versionCode 16
+        versionName '1.3.3'
+        ndk { abiFilters androidAbi.get() }
+        testInstrumentationRunner 'androidx.test.runner.AndroidJUnitRunner'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    androidResources { noCompress += ['onnx', 'ort', 'data', 'weights'] }
+    packaging.jniLibs.excludes += ['lib/x86/**']
+    sourceSets.main.assets.srcDir new File(modelRoot, 'assets')
+    testOptions.unitTests.all { systemProperty 'modelRoot', modelRoot.absolutePath }
+}
+
+dependencies {
+    implementation files(new File(modelRoot, 'sherpa.aar'))
+    implementation 'org.jetbrains.kotlin:kotlin-stdlib:1.9.25'
+    implementation 'com.microsoft.onnxruntime:onnxruntime-android:1.22.0'
+    implementation 'com.google.mlkit:text-recognition:16.0.1'
+    implementation 'androidx.core:core:1.15.0'
+    implementation 'androidx.activity:activity:1.10.1'
+    implementation 'androidx.camera:camera-camera2:1.4.2'
+    implementation 'androidx.camera:camera-lifecycle:1.4.2'
+    implementation 'androidx.camera:camera-view:1.4.2'
+
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'com.microsoft.onnxruntime:onnxruntime:1.22.0'
+    androidTestImplementation 'androidx.test:runner:1.6.2'
+    androidTestImplementation 'androidx.test.ext:junit:1.2.1'
+}
